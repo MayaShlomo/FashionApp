@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Spinner for category filter -->
+    <Spinner
+        android:id="@+id/spinnerCategory"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:prompt="@string/app_name" />
+
+    <!-- Switch for 'Show only Sale items' -->
+    <Switch
+        android:id="@+id/switchSale"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sale only?"
+        android:layout_marginTop="8dp"/>
+
+    <!-- Label that shows the chosen price range -->
+    <TextView
+        android:id="@+id/tvPriceRange"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/price_range_label"
+        android:layout_marginTop="8dp"/>
+
+    <!-- SeekBar to filter items by max price -->
+    <SeekBar
+        android:id="@+id/seekBarPrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="1000"
+        android:progress="500"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- RecyclerView to display the fashion items -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvItems"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp"/>
+
+    <!-- NEW: View Cart Button instead of Checkout -->
+    <Button
+        android:id="@+id/btnViewCart"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/view_cart_btn"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>

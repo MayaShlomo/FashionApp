@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">אופנה שופינג</string>
+
+    <string name="title_cart">העגלה שלך</string>
+    <string name="view_cart_btn">צפייה בעגלה</string>
+    <string name="cart_empty">העגלה ריקה</string>
+    <string name="checkout">לתשלום</string>
+    <string name="checkout_done_msg">ההזמנה בוצעה בהצלחה!</string>
+
+    <string name="remove_item_dialog_title">הסרת פריט</string>
+    <string name="remove_item_dialog_msg">האם להסיר פריט זה?</string>
+    <string name="remove_item_yes">כן</string>
+    <string name="remove_item_no">לא</string>
+
+    <string name="price_range_label">מחיר מקסימלי: </string>
+</resources>

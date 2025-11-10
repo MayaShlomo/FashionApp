@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Fashion Shopping</string>
+
+    <string name="title_cart">Your Cart</string>
+    <string name="view_cart_btn">View Cart</string>
+    <string name="cart_empty">Your cart is empty</string>
+    <string name="checkout">Checkout</string>
+    <string name="checkout_done_msg">Order placed successfully!</string>
+
+    <string name="remove_item_dialog_title">Remove Item</string>
+    <string name="remove_item_dialog_msg">Are you sure you want to remove this item?</string>
+    <string name="remove_item_yes">Yes</string>
+    <string name="remove_item_no">No</string>
+
+    <string name="price_range_label">Max Price: </string>
+
+</resources>
